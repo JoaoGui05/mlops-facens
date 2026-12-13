@@ -15,8 +15,8 @@ done
 | Tag | md5 (8 primeiros caracteres) | Período |
 |---|---|---|
 | `dados-v1` | `fc7d423a` | 01/01/2011 a 31/12/2011 |
-| `dados-v2` | | 01/01/2011 a 30/06/2012 |
-| `dados-v3` | | 01/01/2011 a 31/12/2012 |
+| `dados-v2` | `15af08c5` | 01/01/2011 a 30/06/2012 |
+| `dados-v3` | `7747b2ef` | 01/01/2011 a 31/12/2012 |
 
 fatal: invalid object name 'dados-v1'.
 dados-v1 
@@ -51,8 +51,8 @@ Copie os números de `reports/comparacao.json`.
 
 | Alias | Versão | RMSE | MAE | R² |
 |---|---|---|---|---|
-| `@champion` | | | | |
-| `@challenger` | | | | |
+| `@champion` | 1 | 91.00822322911482 | 64.77237881800056 | 0.26448839811728564 |
+| `@challenger` | 2 | 68.7585787932177 | 43.853176064947164 | 0.8151966460440975 |
 
 ## 3. Decisão
 
