@@ -34,9 +34,9 @@ stages:
     - models
 
   compare:
-    cmd: python src/compare_models.py
+    cmd: python desafio01/compare_models.py
     deps:
-    - src/compare_models.py
+    - desafio01/compare_models.py
     - models
     - data/split/test.csv
     metrics:
